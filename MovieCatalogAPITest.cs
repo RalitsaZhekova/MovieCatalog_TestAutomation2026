@@ -211,5 +211,7 @@ namespace MovieCatalog_BackendTestAutomation_Exam
         {
             this.client?.Dispose();
         }
+
+        // CI smoke change: verifies GitHub Actions runs on push.
     }
 }
